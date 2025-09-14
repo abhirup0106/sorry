@@ -1,0 +1,133 @@
+/* author - deepak tiwari */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif; /* Serif font for elegance */
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffb7fb97; /* Warm peach background with transparency */
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 1.5rem; /* Relative unit for spacing */
+    max-width: 90vw; /* Responsive max-width */
+    width: 100%;
+    margin: 2vw; /* Relative margin */
+    animation: fadeIn 1s ease-in;
+}
+
+.container .tenor-gif-embed {
+    max-width: 40vw; /* Responsive GIF size */
+    width: 100%;
+    max-width: 200px; /* Maintain max cap for larger screens */
+}
+
+.container .btn {
+    display: flex;
+    flex-wrap: wrap; /* Allow buttons to wrap on smaller screens */
+    gap: 1.5rem; /* Consistent spacing */
+    justify-content: center;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #2e1a00; /* Rich brown text */
+    background: #fdf1e876; /* Soft cream button background */
+    padding: 0.8rem 2rem; /* Responsive padding */
+    border-radius: 10px;
+    box-shadow: 0.3rem 0.6rem 1.5rem rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    font-weight: 500;
+    letter-spacing: 0.05rem;
+    font-size: clamp(0.9rem, 2.5vw, 1rem); /* Responsive font size */
+}
+
+.btn a:hover {
+    transform: scale(1.05);
+    background-color: #ffe4c94c; /* Warmer peach on hover */
+}
+
+h1 {
+    color: #3f2a00; /* Darker brown for prominence */
+    font-size: clamp(1.8rem, 5vw, 2.5rem); /* Responsive font size */
+    font-weight: 700;
+    letter-spacing: 0.05rem;
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+}
+
+p {
+    color: #4a3b1a; /* Softer brown for readability */
+    font-size: clamp(0.9rem, 2.5vw, 1.1rem); /* Responsive font size */
+    line-height: 1.6;
+    max-width: 80vw; /* Responsive text width */
+    margin: 0 auto;
+}
+
+/* Keyframes for fade-in animation */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Media query for smaller screens */
+@media screen and (max-width: 600px) {
+    .container {
+        gap: 1rem; /* Reduced spacing for smaller screens */
+        margin: 1rem;
+    }
+
+    .container .tenor-gif-embed {
+        max-width: 60vw; /* Larger GIF on smaller screens */
+    }
+
+    .btn a {
+        padding: 0.6rem 1.5rem; /* Smaller padding */
+        font-size: clamp(0.8rem, 2.5vw, 0.9rem); /* Smaller font */
+    }
+
+    h1 {
+        font-size: clamp(1.5rem, 4.5vw, 2rem); /* Smaller heading */
+    }
+
+    p {
+        max-width: 90vw; /* Wider text block for readability */
+        font-size: clamp(0.8rem, 2.5vw, 1rem);
+    }
+}
+
+/* Media query for larger screens */
+@media screen and (min-width: 1200px) {
+    .container {
+        max-width: 700px; /* Larger container for bigger screens */
+    }
+
+    .container .tenor-gif-embed {
+        max-width: 250px; /* Slightly larger GIF */
+    }
+
+    .btn a {
+        padding: 1rem 2.5rem; /* Larger buttons */
+        font-size: 1.1rem;
+    }
+
+    h1 {
+        font-size: 3rem; /* Larger heading */
+    }
+
+    p {
+        font-size: 1.2rem; /* Larger paragraph text */
+        max-width: 600px;
+    }
+}
